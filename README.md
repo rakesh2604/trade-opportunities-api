@@ -58,5 +58,6 @@ This repository is ready for deployment on [Render](https://render.com).
     *   **Runtime**: Python 3
     *   **Build Command**: `pip install -r requirements.txt`
     *   **Start Command**: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+        *   *Note: If Render defaults to `gunicorn app:app`, change it to the command above!*
     *   **Environment Variables**: Add `GEMINI_API_KEY` with your actual key.
 5.  **Blueprint**: Alternatively, use the included `render.yaml` ("Blueprints" tab).
